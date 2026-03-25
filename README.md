@@ -46,7 +46,7 @@ O usuário informa o valor mensal a ser investido, o número de meses e a taxa d
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/IsabelleBorges26/Financiamento_Flutter.git
+git clone https://github.com/IsabelleBorges26/Investimento_Flutter.git
 Acesse a pasta do projeto:
 cd Financiamento_Flutter
 Instale as dependências:
