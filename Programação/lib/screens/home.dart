@@ -25,7 +25,7 @@ class Home extends StatelessWidget {
                   255,
                   255,
                 ), // azul claro
-                foregroundColor: Color(0xFF300152), // azul escuro (texto)
+                foregroundColor: Color(0xFF300152), 
                 padding: EdgeInsets.symmetric(horizontal: 40, vertical: 18),
                 textStyle: TextStyle(fontSize: 18),
                 shape: RoundedRectangleBorder(
