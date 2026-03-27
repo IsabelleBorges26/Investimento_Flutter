@@ -73,7 +73,7 @@ class _ProdutosState extends State<Produtos> {
             const SizedBox(height: 20),
 
             TextField(
-              style: const TextStyle(color: Colors.white), // 👈 corrigido
+              style: const TextStyle(color: Colors.white), 
               decoration: campo("Investimento mensal"),
               onChanged: (value) {
                 investimentoMensal = double.tryParse(value) ?? 0;
@@ -83,7 +83,7 @@ class _ProdutosState extends State<Produtos> {
             const SizedBox(height: 10),
 
             TextField(
-              style: const TextStyle(color: Colors.white), // 👈 corrigido
+              style: const TextStyle(color: Colors.white), 
               decoration: campo("Taxa de juros (%)"),
               onChanged: (value) {
                 taxaJurosMensal = (double.tryParse(value) ?? 0) / 100;
@@ -93,7 +93,7 @@ class _ProdutosState extends State<Produtos> {
             const SizedBox(height: 10),
 
             TextField(
-              style: const TextStyle(color: Colors.white), // 👈 corrigido
+              style: const TextStyle(color: Colors.white),
               decoration: campo("Número de meses"),
               onChanged: (value) {
                 numeroMeses = int.tryParse(value) ?? 0;
